@@ -1,0 +1,5 @@
+config BR2_PACKAGE_SENTINEL
+	bool "sentinel daemon"
+	help
+	  The Sentinel System Monitoring Daemon.
+	  Runs a TCP server on port 8080 to serve system load averages.
